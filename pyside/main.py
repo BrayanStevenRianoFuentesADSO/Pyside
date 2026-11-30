@@ -1,20 +1,14 @@
-from PySide6.QtWidgets import QApplication, QWidget
+from PySide6.QtWidgets import QApplication, QWidget, QLabel
 
-app=QApplication([])
+app = QApplication([])
 
-window=QWidget()
+window = QWidget()
+window.setWindowTitle("Aprendiendo widgets")
+window.resize(800, 500)
+window.setMinimumSize(400, 300)
 
-window.setWindowTitle("Este es el titulo")
-window.resize(800,500)
-window.setMinimumSize(400,300)
-window.setMaximumSize(1200,800)
-window.setFixedSize(800,500)
-
+label = QLabel("Hola, mundo", window)
 
 window.show()
 
-print("antes del bucle de eventos")
-
 app.exec()
-
-print("despues del bucle de eventos")
