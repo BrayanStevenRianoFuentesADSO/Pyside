@@ -19,5 +19,6 @@ Nombre: {nombre_producto}
 Precio Unitario {precio_unitario}
 Cantidad: {cantidad}
 Porcentaje descuento: {porcentaje_descuento}
+Descuento Monetario: {descuento}
 Subtotal: {subtotal}
 total {total}""")
