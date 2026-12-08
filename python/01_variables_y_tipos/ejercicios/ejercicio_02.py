@@ -4,8 +4,8 @@
 # Solicita dos números enteros y muestra el resultado de los siete operadores aritméticos estudiados.
 # Puedes asumir que el segundo número es distinto de cero.
 
-num1 = 12
-num2 = 5
+num1 = int(input("Ingresa el primer numero "))
+num2 = int(input("Ingresa el segundo numero "))
 
 print(f"""
 suma: {num1 + num2}
